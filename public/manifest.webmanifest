@@ -1,0 +1,17 @@
+{
+  "name": "Deal Hunter Astana",
+  "short_name": "Deal Hunter",
+  "description": "Aggregator of grocery offers for Astana.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ec",
+  "theme_color": "#f7f4ec",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
